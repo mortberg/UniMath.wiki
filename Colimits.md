@@ -6,7 +6,7 @@
 * finitary functors (https://github.com/UniMath/UniMath/issues/140)
 
 
-# Plan (9/10)
+# Plan (2015-10-09)
 
 * Adapt colimits in HSET to new definition of colimits
 * Given "G : functor C C" and a F-coalgebra (X,f : X -> F x), define the diagram:
@@ -17,8 +17,6 @@
   There are different possible approaches:
     - Manually.
     - Build as a functor from the indexing category. Either use N and m<=n, or N and only n<=Sn.
-
-
 
 
 # Lambda calculus example:
