@@ -9,25 +9,33 @@
 # Plan (2015-10-09)
 
 * Adapt colimits in HSET to new definition of colimits
-* Given "G : functor C C" and a F-coalgebra (X,f : X -> F x), define the diagram:
+* Given "G : functor C C" and a F-coalgebra (X,f : X -> F x), define the diagram/chain:
 
-        f        Ff          F^2f
-    X ----> F X ----> F^2 X ------> ...
+    X --f--> F X --Ff--> F^2 X ---F^2f---> ...
 
   There are different possible approaches:
     - Manually.
     - Build as a functor from the indexing category. Either use N and m<=n, or N and only n<=Sn.
 
+* Main theorem: Prove that for a "good" functor F the colimit of the chain 
+
+     0 --> F0 --> F^2 0 --> ...
+
+  is the initial algebra of F.
+
+* Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
+
+* Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
 
 # Lambda calculus example:
 
 Lam(F) := Id + F * F + F o option
 
-1 is initial in [SET,SET] (ie X |-> {})
+0 is initial in [SET,SET] (ie X |-> {})
 
 This gives:
 
-Lam(1) = Id + 0 + 0 = Id
+Lam(0) = Id + 0 + 0 = Id
 Lam(Id) = Id + Id * Id + option
 ...
 
