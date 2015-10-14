@@ -22,6 +22,10 @@
      0 --> F0 --> F^2 0 --> ...
 
   is the initial algebra of F.
+  For a proof of this fact, see
+  *   http://ncatlab.org/nlab/show/initial+algebra+of+an+endofunctor
+  *   http://ncatlab.org/nlab/show/terminal+coalgebra+for+an+endofunctor
+
 
 * Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
 
