@@ -27,6 +27,8 @@
 
 * Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
 
+* Prove Lambek's lemma?
+
 # Lambda calculus example:
 
 Lam(F) := Id + F * F + F o option
