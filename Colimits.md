@@ -26,6 +26,7 @@
   *   http://ncatlab.org/nlab/show/initial+algebra+of+an+endofunctor
   *   http://ncatlab.org/nlab/show/terminal+coalgebra+for+an+endofunctor
   *   https://www.tu-braunschweig.de/Medien-DB/iti/survey_full.pdf (Theorem 2.1.9)
+  *   http://www.math.vanderbilt.edu/~tacl2013/coursematerials/TACLconstruction.pdf (page 11)
 
 
 * Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
