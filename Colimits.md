@@ -1,6 +1,6 @@
 # To do
 
-* Prove Lambek's lemma
+* Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf
 
 * Define products+initial as limits, and coproducts+terminal as colimits.
 
