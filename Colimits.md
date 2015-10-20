@@ -1,13 +1,49 @@
 # To do
 
+* Prove Lambek's lemma
+
+* Define products+initial as limits, and coproducts+terminal as colimits.
+
+* Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset
+
+* Get simple proofs that HSET has products, initial, coproducts and terminal. 
+
+* Finish list example. Define recursion and induction. Implement some operations (head, tail, ++...) and prove properties.
+
+* Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
+
+* A set is the colimit of its finite subsets (see https://github.com/UniMath/UniMath/issues/139)
+
+* Finitary functors (https://github.com/UniMath/UniMath/issues/140)
+
+
+
+# Lambda calculus example:
+
+Lam(F) := Id + F * F + F o option
+
+0 is initial in [SET,SET] (ie X |-> {})
+
+This gives:
+
+Lam(0) = Id + 0 + 0 = Id
+Lam(Id) = Id + Id * Id + option
+...
+
+The intuition is that 
+
+Lam^1(1)   <=>   trees of height <= 1
+Lam^2(1)   <=>   trees of height <= 2
+...
+
+The construction of colimits in SET mods out Lam^1(1) from Lam^2(1), etc. 
+
+
+
+# Done
+
 * definition of colimits - via cocones, i.e. as dualization of limits/cones?
 * colimits in HSET (see formula here: http://math.stackexchange.com/questions/567994/what-really-is-a-colimit-of-sets)
-* a set is the colimit of its finite subsets (see https://github.com/UniMath/UniMath/issues/139)
-* finitary functors (https://github.com/UniMath/UniMath/issues/140)
-
-
-# Plan (2015-10-09)
-
 * Adapt colimits in HSET to new definition of colimits
 * Given "G : functor C C" and a F-coalgebra (X,f : X -> F x), define the diagram/chain:
 
@@ -30,27 +66,3 @@
 
 
 * Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
-
-* Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
-
-* Prove Lambek's lemma?
-
-# Lambda calculus example:
-
-Lam(F) := Id + F * F + F o option
-
-0 is initial in [SET,SET] (ie X |-> {})
-
-This gives:
-
-Lam(0) = Id + 0 + 0 = Id
-Lam(Id) = Id + Id * Id + option
-...
-
-The intuition is that 
-
-Lam^1(1)   <=>   trees of height <= 1
-Lam^2(1)   <=>   trees of height <= 2
-...
-
-The construction of colimits in SET mods out Lam^1(1) from Lam^2(1), etc. 
