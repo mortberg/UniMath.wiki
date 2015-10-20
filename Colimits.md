@@ -1,10 +1,10 @@
 # To do
 
-* Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf
+* Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf (a)
 
-* Define products+initial as limits, and coproducts+terminal as colimits.
+* Define products+initial as limits, and coproducts+terminal as colimits. (b)
 
-* Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset
+* Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset (b)
 
 * Get simple proofs that HSET has products, initial, coproducts and terminal. 
 
