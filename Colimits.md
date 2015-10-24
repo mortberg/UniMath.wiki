@@ -1,8 +1,6 @@
 # To do
 
-* Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf (a)
-
-* Define products+initial as limits, and coproducts+terminal as colimits. (b)
+* Define products+terminal as limits, and coproducts+initial as colimits. (b)
 
 * Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset (b)
 
@@ -68,3 +66,5 @@ The construction of colimits in SET mods out Lam^1(1) from Lam^2(1), etc.
 
 
 * Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
+
+* Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf (a)
