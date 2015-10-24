@@ -8,6 +8,8 @@
 
 * Get simple proofs that HSET has products, initial, coproducts and terminal. 
 
+* Replace Coproduct_functor_precat in FunctorPointwiseCoproduct with the general result for colimits (and the same for FunctorPointwiseProduct once we have the theorem for limits).
+
 * Finish list example. Define recursion and induction. Implement some operations (head, tail, ++...) and prove properties.
 
 * Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
