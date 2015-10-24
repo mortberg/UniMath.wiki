@@ -1,6 +1,6 @@
 # To do
 
-* Define products+terminal as limits, and coproducts+initial as colimits. (b)
+* Define pullbacks+products+terminal as limits, and pushouts+coproducts+initial as colimits. (b)
 
 * Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset (b)
 
