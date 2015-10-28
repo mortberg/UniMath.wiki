@@ -1,11 +1,5 @@
 # To do
 
-* Define pullbacks+products+terminal as limits, and pushouts+coproducts+initial as colimits. (b)
-
-* Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset (b)
-
-* Get simple proofs that HSET has products, initial, coproducts and terminal. 
-
 * Replace Coproduct_functor_precat in FunctorPointwiseCoproduct with the general result for colimits (and the same for FunctorPointwiseProduct once we have the theorem for limits).
 
 * Finish list example. Define recursion and induction. Implement some operations (head, tail, ++...) and prove properties.
@@ -68,3 +62,9 @@ The construction of colimits in SET mods out Lam^1(1) from Lam^2(1), etc.
 * Prove "shifting" theorem of chains. Intuition the information at stage n is contained in stage n+1. (Lemma 12 in "Non-wellfounded trees in HoTT").
 
 * Prove Lambek's lemma: http://www.cs.indiana.edu/cmcs/categories.pdf (a)
+
+* Prove that HSET has limits: http://ncatlab.org/nlab/show/limits+and+colimits+by+example#limcoliminset (b)
+
+* Define pullbacks+products+terminal as limits, and pushouts+coproducts+initial as colimits. (b)
+
+* Get simple proofs that HSET has products, initial, coproducts and terminal. 
