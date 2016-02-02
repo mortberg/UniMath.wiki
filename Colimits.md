@@ -4,7 +4,7 @@
 
 * Finish list example. Define recursion and induction. Implement some operations (head, tail, ++...) and prove properties.
 
-* Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". 
+* Prove that any binding signature is given by a "good" functor, ie polynomial functors are "good". (see http://www.pps.univ-paris-diderot.fr/~metayer/PDF/fix.pdf)
 
 * A set is the colimit of its finite subsets (see https://github.com/UniMath/UniMath/issues/139)
 
