@@ -10,6 +10,7 @@
 
 * Finitary functors (https://github.com/UniMath/UniMath/issues/140)
 
+* Implement some examples from: http://kodu.ut.ee/~varmo/papers/thesis.pdf ?
 
 
 # Lambda calculus example:
